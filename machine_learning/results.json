@@ -1,0 +1,88 @@
+{
+  "version": "f4f6ad9e1331",
+  "selected": "LogisticRegression",
+  "validation_loss": {
+    "DummyClassifier": 0.6224734070645147,
+    "LogisticRegression": 0.3784371406617708,
+    "DecisionTreeClassifier": 0.49126938708186146,
+    "RandomForestClassifier": 0.4049957910439697,
+    "SVC": 0.4236619633129385,
+    "KNeighborsClassifier": 0.432834554451901,
+    "GradientBoostingClassifier": 0.4336360070208263,
+    "XGBClassifier": 0.4182256517815004
+  },
+  "test": {
+    "accuracy_score": 0.8372093023255814,
+    "precision_score": 0.8285714285714286,
+    "recall_score": 0.9666666666666667,
+    "f1_score": 0.8923076923076924,
+    "roc_auc_score": 0.9256410256410256,
+    "average_precision_score": 0.9691877975913259,
+    "log_loss": 0.3369283090845581,
+    "brier_score_loss": 0.10628652873291443
+  },
+  "matrix": [
+    [
+      7,
+      6
+    ],
+    [
+      1,
+      29
+    ]
+  ],
+  "rows": 215,
+  "classes": {
+    "Placed": 148,
+    "Not Placed": 67
+  },
+  "missing": {
+    "sl_no": 0,
+    "gender": 0,
+    "ssc_p": 0,
+    "ssc_b": 0,
+    "hsc_p": 0,
+    "hsc_b": 0,
+    "hsc_s": 0,
+    "degree_p": 0,
+    "degree_t": 0,
+    "workex": 0,
+    "etest_p": 0,
+    "specialisation": 0,
+    "mba_p": 0,
+    "status": 0,
+    "salary": 67
+  },
+  "statistics": {
+    "ssc_p": {
+      "count": 215.0,
+      "mean": 67.30339534883721,
+      "std": 10.827205398231452,
+      "min": 40.89,
+      "25%": 60.599999999999994,
+      "50%": 67.0,
+      "75%": 75.7,
+      "max": 89.4
+    },
+    "hsc_p": {
+      "count": 215.0,
+      "mean": 66.33316279069768,
+      "std": 10.89750915750298,
+      "min": 37.0,
+      "25%": 60.9,
+      "50%": 65.0,
+      "75%": 73.0,
+      "max": 97.7
+    },
+    "degree_p": {
+      "count": 215.0,
+      "mean": 66.37018604651163,
+      "std": 7.35874328733944,
+      "min": 50.0,
+      "25%": 61.0,
+      "50%": 66.0,
+      "75%": 72.0,
+      "max": 91.0
+    }
+  }
+}

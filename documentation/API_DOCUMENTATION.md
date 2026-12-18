@@ -1,0 +1,2 @@
+﻿# HTTP API
+Open /docs for schemas. POST /api/auth/register or /api/auth/login with email and password. Use the returned JWT in Authorization Bearer. GET /api/me returns role-specific state. POST /api/profile replaces the profile. POST /api/predict saves a result. POST /api/simulate accepts marks only. POST /api/resume takes multipart file and optional jd. GET /api/report/pdf returns bytes. DELETE /api/me permanently deletes the student account.

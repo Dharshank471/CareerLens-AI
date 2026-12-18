@@ -1,0 +1,2 @@
+﻿# Storage
+users holds unique email, Argon2 digest, role, token version and a JSON profile. records has an indexed owner foreign key, indexed event kind and JSON payload. UTC timestamps are minute resolution, sorted by descending record ID. Deleting a student removes owned events. Model files are outside SQL. Run python -m alembic upgrade head from the activated environment. Future normalization should separate quiz attempts and individual answers.

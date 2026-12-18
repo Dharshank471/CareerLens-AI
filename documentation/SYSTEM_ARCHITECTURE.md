@@ -1,0 +1,2 @@
+﻿# Runtime boundaries
+Vite proxies /api during development. In single-server mode FastAPI serves the built React assets after API routes. Browser memory holds a two-hour bearer token. Reload requires login. Logout invalidates every token for the account. Staff use the same identity endpoint with a separate aggregate response. A single process owns the login throttle and default ephemeral signing key.

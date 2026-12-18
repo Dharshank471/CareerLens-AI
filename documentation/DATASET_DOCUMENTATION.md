@@ -1,0 +1,4 @@
+﻿# Campus Recruitment
+[Kaggle source](https://www.kaggle.com/datasets/benroshan/factors-affecting-campus-placement) · [Archive](https://www.kaggle.com/api/v1/datasets/download/benroshan/factors-affecting-campus-placement). Kaggle API licenseName CC0 Public Domain. Original CSV preserved. 215 MBA records, 15 columns, 148 placed and 67 not placed. Only salary has missing values (67). The three model inputs are secondary school percentage ssc_p, higher secondary percentage hsc_p and undergraduate percentage degree_p. status supplies labels. Excluded serial, gender, boards, streams, degree type, work experience, test, specialisation, MBA score and salary. No CGPA conversion.
+
+[UCI Student Performance](https://archive.ics.uci.edu/dataset/320/student+performance) concerns secondary school grades in Portugal. It lacks placement outcomes and was excluded. No external skill benchmark was used.

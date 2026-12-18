@@ -1,0 +1,13 @@
+**
+!backend/
+!backend/**
+!frontend/
+!frontend/**
+frontend/node_modules
+frontend/dist
+**/__pycache__
+!machine_learning/
+!machine_learning/train.py
+!datasets/
+!datasets/raw/
+!datasets/raw/Placement_Data_Full_Class.csv
