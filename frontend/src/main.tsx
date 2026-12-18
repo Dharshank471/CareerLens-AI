@@ -287,7 +287,7 @@ function App() {
             <button onClick={() => auth("register")}>Analyze my profile</button>
             <p>
               AI-Based Student Placement Prediction and Employability Assessment
-              Using Machine Learning · Rakesh Darsi
+              Using Machine Learning · K DHARSHAN
             </p>
           </>
         )}

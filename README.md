@@ -234,7 +234,7 @@ The browser test uses a temporary database and regenerates the screenshots. [Rea
 
 ## 👨‍💻 Author
 
-**Rakesh Darsi**
+**K DHARSHAN**
 
 - [GitHub profile](https://github.com/Dharshank471)
 - [CareerLens AI repository](https://github.com/Dharshank471/CareerLens-AI)
