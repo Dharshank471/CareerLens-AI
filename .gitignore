@@ -14,3 +14,15 @@ datasets/raw/*
 *.key
 *.bak
 
+.env.*
+!.env.example
+*.pem
+*.sqlite*
+uploads/
+resumes/
+reports/
+*.docx
+*.pdf
+*.token
+credentials*.json
+.coverage
